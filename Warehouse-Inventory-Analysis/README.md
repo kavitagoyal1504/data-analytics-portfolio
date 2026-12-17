@@ -27,3 +27,20 @@ This project uses fictional sample data for learning and portfolio demonstration
 ## Power BI Dashboard
 
 ![Warehouse Inventory Dashboard](Screenshot%202026-12-17%20034741.png)
+
+## Key Findings
+
+- Total inventory value: approximately $236K.
+- Total available stock: 2,473 units.
+- Products analyzed: 15.
+- Low-stock inventory lines: 6.
+- Stock audit identified 7 shortages, 5 matched records, and 3 excess records.
+- WH-B had the highest available stock among the three warehouses.
+
+## Skills Demonstrated
+
+- SQL queries and data analysis
+- Inventory and stock audit analysis
+- Excel reporting
+- Power BI dashboard development
+- KPI creation and data visualization
