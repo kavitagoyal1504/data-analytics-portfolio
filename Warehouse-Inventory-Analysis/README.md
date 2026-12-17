@@ -23,3 +23,7 @@ This is a practice portfolio project focused on warehouse inventory management a
 
 ## Data Disclaimer
 This project uses fictional sample data for learning and portfolio demonstration. It is not an official company project.
+
+## Power BI Dashboard
+
+![Warehouse Inventory Dashboard](Screenshot%202026-12-17%20034741.png)
